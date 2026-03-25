@@ -1,0 +1,6 @@
+{
+  "server_ip": "38.54.57.90",
+  "port": 990,
+  "mtu_fake_lag": 450,
+  "blink_duration": 1200
+}
